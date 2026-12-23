@@ -2,8 +2,25 @@ allowBuilds:
   'core-js': true
   'core-js-pure': true
 
-auditConfig:
-  ignoreGhsas: [ GHSA-gcqx-w48m-w2h4 ]
+audit:
+  ignore:
+    # deepmerge, prototype poisoning of returned objects. no patched version
+    # exists, and it comes in under @svgr/plugin-svgo only.
+    - GHSA-gcqx-w48m-w2h4
+    # the six domutils advisories are patched only in domutils@4, which dropped
+    # the isTag/isText/isComment/hasChildren re-exports it used to carry over
+    # from domelementtype. css-select@4.3.0 and @5.2.2 use domutils as their
+    # default adapter and call adapter.isTag, and cheerio-select@2.1.0 calls
+    # DomUtils.isTag directly, so forcing domutils@4 breaks cheerio. docusaurus
+    # pins both chains — cheerio@1.0.0-rc.12 under plugin-content-blog, and
+    # renderkid@3.0.0 under pretty-error — and both of those are their latest
+    # releases, so a fix needs upstream first. Drop these once one ships.
+    - GHSA-42h4-gpjh-8xhf
+    - GHSA-67qx-9g9r-35qr
+    - GHSA-qx47-vpjg-465w
+    - GHSA-f3vc-4w2g-4762
+    - GHSA-5pwf-qwq7-cwxj
+    - GHSA-pvqx-4ghw-x6gp
 
 blockExoticSubdeps: true
 
