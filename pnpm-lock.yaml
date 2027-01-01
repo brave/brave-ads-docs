@@ -218,11 +218,11 @@ importers:
         specifier: 3.10.2
         version: 3.10.2(@algolia/client-search@5.55.1)(@mdx-js/react@3.1.1(@types/react@19.2.17)(react@19.3.1))(@types/react@19.2.17)(clean-css@5.3.3)(cssnano@6.1.2(postcss@8.5.25))(csso@5.0.5)(debug@4.4.3(supports-color@8.1.1))(html-minifier-terser@7.2.0)(postcss@8.5.25)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(search-insights@2.17.3)(supports-color@8.1.1)(typescript@5.9.3)
       '@fontsource/inter':
-        specifier: 5.3.0
-        version: 5.3.0
+        specifier: 6.0.0
+        version: 6.0.0
       '@fontsource/poppins':
-        specifier: 5.3.0
-        version: 5.3.0
+        specifier: 6.0.0
+        version: 6.0.0
       clsx:
         specifier: 2.1.1
         version: 2.1.1
@@ -1443,11 +1443,11 @@ packages:
     resolution: {integrity: sha512-xx0W3eav2uW1NRIpuHJWNwLTC15xPNjU4Uxi9NSnd3swYC96BE3vFiT93SD8s24kmAAWNwgZwfZ2fghGZ01Lcw==}
     engines: {node: '>=20.0'}
 
-  '@fontsource/inter@5.3.0':
-    resolution: {integrity: sha512-RofMylZmjlJEfELXeNHFWBRcSs75rGU/6bV2S2jfnvv/3rPXPGe0LgUJTklcHZ9lM4OZmAVFhcJPnACfb91A3g==}
+  '@fontsource/inter@6.0.0':
+    resolution: {integrity: sha512-Czbu4oqh7nsu/uczFIfuTZue8ErqDNBOeIAb88RxiXkmVIEI2SHxWH/aIMO0XXqKx8FNDvLBAoA6pEgJjMILDw==}
 
-  '@fontsource/poppins@5.3.0':
-    resolution: {integrity: sha512-cms1nM7U6SN8epIV1WMVOV8VsA645aSm3wHfzIQnkk188U341ThbJGSl2Sv54V29gnDbT2arMPfLzvVIIVCceQ==}
+  '@fontsource/poppins@6.0.0':
+    resolution: {integrity: sha512-H1aENz9cCd0b5L5S/wFGo7/kyFzX0JpJ4jwjw3xpVstzbIKjnpgZ4oRmVx0ALn57+0OvrHq+0zf4e14ZiCO9TA==}
 
   '@hapi/hoek@9.3.0':
     resolution: {integrity: sha512-/c6rf4UJlmHlC9b5BaNvzAcFv7HZ2QHaV0D4/HNlBdvFnvQq8RI4kYdhyPCl7Xj+oWvTWQ8ujhqS53LIgAe6KQ==}
@@ -7629,9 +7629,9 @@ snapshots:
       - uglify-js
       - webpack-cli
 
-  '@fontsource/inter@5.3.0': {}
+  '@fontsource/inter@6.0.0': {}
 
-  '@fontsource/poppins@5.3.0': {}
+  '@fontsource/poppins@6.0.0': {}
 
   '@hapi/hoek@9.3.0': {}
 
