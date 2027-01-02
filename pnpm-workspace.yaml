@@ -21,6 +21,20 @@ audit:
     - GHSA-f3vc-4w2g-4762
     - GHSA-5pwf-qwq7-cwxj
     - GHSA-pvqx-4ghw-x6gp
+    # the eight html-minifier-terser advisories have no patched version: they
+    # cover <=8.0.0 and 8.0.0 is the latest published release. it is reached
+    # only through html-webpack-plugin > @docusaurus/core, so it runs during
+    # `docusaurus build`, minifying the html generated from our own markdown and
+    # theme templates. the deployed site is static, so it never sees visitor
+    # input. Drop these once upstream ships a fix.
+    - GHSA-rhj3-8v7v-9x9v
+    - GHSA-8hjf-fpv2-qp3w
+    - GHSA-64vc-xmc6-68xc
+    - GHSA-w94h-pxwq-2r67
+    - GHSA-8qm5-hj8f-2jcg
+    - GHSA-fqqw-8w82-9whr
+    - GHSA-xj2w-hgmw-33h3
+    - GHSA-xwg2-h89f-j6f4
 
 blockExoticSubdeps: true
 
@@ -28,6 +42,7 @@ minimumReleaseAge: 10080
 
 overrides:
   '@babel/plugin-transform-modules-systemjs@>=7.12.0 <=7.29.3': '^7.29.4'
+  '@isaacs/nonrecursive-glob-match@>=1.0.1 <=1.1.10': ^1.1.11
   body-parser@<1.20.9: ^1.20.9
   brace-expansion@<5.0.12: ^5.0.12
   browserslist@<=4.28.6: ^4.28.7
@@ -42,10 +57,10 @@ overrides:
   image-size@<=2.0.2: ^2.0.3
   joi@<17.13.9: ^17.13.9
   js-yaml@>=3.0.0 <3.15.2: ^3.15.2
-  js-yaml@>=4.0.0 <4.3.2: ^4.3.2
+  js-yaml@>=4.0.0 <4.3.3: ^4.3.3
   launch-editor@<=2.14.1: ^2.14.2
   lodash@>=4.0.0 <=4.17.22: '^4.18'
-  minimatch@<11.0.10: ^11.0.10
+  minimatch@<11.0.25: ^11.0.25
   nanoid@<3.3.18: ^3.3.18
   node-forge@<1.4.0: '^1.4.0'
   parse5@>=7.0.0 <8.1.1: ^8.1.1
@@ -65,5 +80,5 @@ overrides:
   webpack-dev-middleware@<7.4.6: ^7.4.6
   webpack-dev-server@<=5.2.5: ^5.2.6
   websocket-driver@<0.8.3: ^0.8.3
-  ws@>=7.0.0 <7.5.14: ^7.5.14
-  ws@>=8.0.0 <8.23.0: ^8.23.0
+  ws@>=7.0.0 <7.5.16: ^7.5.16
+  ws@>=8.0.0 <8.23.4: ^8.23.4
